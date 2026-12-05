@@ -1,0 +1,7 @@
+pymupdf
+pillow
+numpy
+pandas
+python-dotenv
+pydantic
+pytest

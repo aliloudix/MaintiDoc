@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Environnements virtuels
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# IDE
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Données générées et documents privés
+data/raw/*
+data/processed/*
+data/images/*
+data/tables/*
+data/datasets/*
+
+# Modèles IA
+*.pt
+*.pth
+*.safetensors
+*.gguf
+models_cache/
+checkpoints/
+
+# Stockage local
+qdrant_storage/
+postgres_data/
+minio_data/
+*.db
+*.sqlite3
+
+# MLOps
+mlruns/
+mlartifacts/
+
+# Logs
+logs/
+*.log
+
+# Système
+.DS_Store
+Thumbs.db
+
+# Conservation des dossiers vides
+!.gitkeep
