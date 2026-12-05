@@ -1,0 +1,22 @@
+{
+    "corpus_name": "MaintiDoc SAN Corpus",
+    "corpus_version": "1.0",
+    "documents": [
+        {
+            "document_id": "SAN-MAN-001",
+            "filename": "Manuel_Maintenance_SAN_Projet_Integrateur.pdf",
+            "title": "Manuel de maintenance d'un système SAN",
+            "revision": "1.1",
+            "language": "fr",
+            "equipment_type": "SAN",
+            "equipment_id": "SAN-LAB-2000",
+            "document_type": "maintenance_manual",
+            "source": "pedagogical",
+            "access_groups": [
+                "maintenance",
+                "administration"
+            ],
+            "status": "active"
+        }
+    ]
+}
