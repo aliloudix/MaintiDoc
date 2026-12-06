@@ -5,3 +5,7 @@ pandas
 python-dotenv
 pydantic
 pytest
+qdrant-client==1.20.0
+psycopg[binary]
+sqlalchemy
+minio
