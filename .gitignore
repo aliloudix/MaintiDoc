@@ -60,3 +60,20 @@ Thumbs.db
 
 # Conservation des dossiers vides
 !.gitkeep
+
+# Testing
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# Data preparation
+data/ocr/*
+!data/ocr/.gitkeep
+
+data/chunks/*
+!data/chunks/.gitkeep
+
+data/prepared/*
+!data/prepared/.gitkeep

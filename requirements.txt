@@ -9,3 +9,6 @@ qdrant-client==1.20.0
 psycopg[binary]
 sqlalchemy
 minio
+pytesseract
+tokenizers==0.22.2
+huggingface-hub
